@@ -1,1 +1,1 @@
-export class Booking {}
+export { Booking } from '../schemas/booking.schema';

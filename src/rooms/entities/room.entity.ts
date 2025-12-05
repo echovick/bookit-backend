@@ -1,1 +1,1 @@
-export class Room {}
+export { Room } from '../schemas/room.schema';
